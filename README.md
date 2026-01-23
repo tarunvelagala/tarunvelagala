@@ -12,10 +12,15 @@ Inspired by tarunvelagala.github.io
 
 Passionate Programmer • Interactive Team-player
 
+## 🌐 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarunvelagala)  
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)](https://tarunvelagala.github.io)  
+
 ## 📈 GitHub Stats
 
-<!-- ![Tarun’s GitHub stats](https://github-readme-stats.vercel.app/api?username=tarunvelagala&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tarunvelagala&layout=compact&theme=radical) !-->
+![Tarun’s GitHub stats](https://github-readme-stats.vercel.app/api?username=tarunvelagala&show_icons=true&theme=radical)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tarunvelagala&layout=compact&theme=radical)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=tarunvelagala&theme=dark&hide_border=true)](https://git.io/streak-stats)
 ---
@@ -48,13 +53,6 @@ Passionate Programmer • Interactive Team-player
 - Obsessed with making things better  
 - Traveller  
 - Always chasing positive vibes  
-
----
-
-## 🌐 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarunvelagala)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)](https://tarunvelagala.github.io)  
 
 ---
 
