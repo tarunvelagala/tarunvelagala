@@ -21,8 +21,8 @@ Passionate Programmer • Interactive Team-player
 
 ![Tarun’s GitHub stats](https://github-readme-stats.vercel.app/api?username=tarunvelagala&show_icons=true&theme=radical)  
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tarunvelagala&layout=compact&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com/?user=tarunvelagala&theme=dark&hide_border=true)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=tarunvelagala&theme=dark&hide_border=true)](https://git.io/streak-stats)
 ---
 
 ## 💻 Skills
