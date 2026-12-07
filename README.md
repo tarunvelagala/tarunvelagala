@@ -10,7 +10,7 @@ Inspired by tarunvelagala.github.io
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tarunvelagala" target="https://www.linkedin.com/in/tarunvelagala/">
+  <a href="https://www.linkedin.com/in/tarunvelagala" target="blank">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://tarunvelagala.github.io" target="blank">
