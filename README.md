@@ -16,11 +16,14 @@ Inspired by tarunvelagala.github.io
   <a href="https://tarunvelagala.github.io" target="blank">
     <img src="https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=FF7139" alt="Portfolio">
   </a>
-  <a href="https://github.com/tarunvelagala" target="https://github.com/tarunvelagala">
+  <a href="https://github.com/tarunvelagala" target="blank">
     <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
   <a href="mailto:tarunvelagala@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+  <a href="https://drive.google.com/file/d/1iIDnWqYIKZfkR-MPc7sYQP-TWPxYOnEh/view?usp=sharing" target="_blank">
+    <img src="https://img.shields.io/badge/-Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume">
   </a>
 </p>
 
