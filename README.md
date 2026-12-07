@@ -10,13 +10,13 @@ Inspired by tarunvelagala.github.io
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tarunvelagala" target="blank">
+  <a href="https://www.linkedin.com/in/tarunvelagala" target="https://www.linkedin.com/in/tarunvelagala/">
     <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://tarunvelagala.github.io" target="blank">
     <img src="https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=FF7139" alt="Portfolio">
   </a>
-  <a href="https://github.com/tarunvelagala" target="blank">
+  <a href="https://github.com/tarunvelagala" target="https://github.com/tarunvelagala">
     <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
   <a href="mailto:tarunvelagala@gmail.com" target="_blank">
